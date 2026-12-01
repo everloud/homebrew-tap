@@ -3,8 +3,8 @@
 class Revid < Formula
   desc "Say how a video was made: shots, transitions, on-screen text and sound"
   homepage "https://download.everloud.ai/revid/install.sh"
-  url "https://download.everloud.ai/revid/cli/0.2.0/revid-0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "0e61b35d2d9df9e6e33c1c4b1135b7f2a321b511d9439bb5e61118d2416aaa02"
+  url "https://download.everloud.ai/revid/cli/0.3.0/revid-0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "61509e532640d606a7c87ab30a37b4f3ca5130dd94357c68aa62056d790a66a1"
   license :cannot_represent
 
   livecheck do
