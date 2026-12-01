@@ -32,7 +32,9 @@ jobs:
           brew test everloud/tap/revid
           brew linkage everloud/tap/revid
 
-      - name: Install the cask
+      - name: Install the casks
         run: |
           brew install --cask everloud/tap/revid-tagger
           spctl --assess --type execute --verbose=2 "/Applications/revid tagger.app"
+          brew install --cask everloud/tap/everloud
+          spctl --assess --type execute --verbose=2 "/Applications/Everloud.app"
