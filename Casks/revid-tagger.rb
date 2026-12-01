@@ -2,8 +2,8 @@
 # the release of everloud/revid. Its release job updates `version` and
 # `sha256` here.
 cask "revid-tagger" do
-  version "0.2.0"
-  sha256 "50436636f8cbac7ad166d77cbf10bde523e7e05c2d07edbcb58f24409ec84639"
+  version "0.3.0"
+  sha256 "6512354fd313869d54876752732a703c4aa6d2b1b6e42c30cefc7c6086fb20d3"
 
   url "https://download.everloud.ai/revid/tagger/#{version}/revid-tagger-#{version}-aarch64.dmg"
   name "revid tagger"
