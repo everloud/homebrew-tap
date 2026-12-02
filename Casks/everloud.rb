@@ -3,8 +3,8 @@
 # scripts/release/everloud.rb there, with the new `version` and `sha256`:
 # change the recipe in that repository, not here.
 cask "everloud" do
-  version "0.2.1"
-  sha256 "880626d596af0c33a14cb9aa03acb219d8bc2703c85786b0597b033baae14335"
+  version "0.3.0"
+  sha256 "b6b1bcf0a5e52d6c56441b6c340dcfb0e42ca5d766a07881dc72421bed7e973f"
 
   url "https://download.everloud.ai/everloud/desktop/#{version}/Everloud-#{version}-aarch64.dmg"
   name "Everloud"
@@ -26,10 +26,10 @@ cask "everloud" do
   # The account's caches and renders on this computer. The session and the
   # provider credentials stay in the keychain.
   zap trash: [
-    "~/Library/Application Support/com.everloud.desktop",
-    "~/Library/Caches/com.everloud.desktop",
-    "~/Library/Preferences/com.everloud.desktop.plist",
-    "~/Library/Saved Application State/com.everloud.desktop.savedState",
-    "~/Library/WebKit/com.everloud.desktop",
+    "~/Library/Application Support/ai.everloud.desktop",
+    "~/Library/Caches/ai.everloud.desktop",
+    "~/Library/Preferences/ai.everloud.desktop.plist",
+    "~/Library/Saved Application State/ai.everloud.desktop.savedState",
+    "~/Library/WebKit/ai.everloud.desktop",
   ]
 end
