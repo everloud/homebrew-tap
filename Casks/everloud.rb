@@ -3,8 +3,8 @@
 # scripts/release/everloud.rb there, with the new `version` and `sha256`:
 # change the recipe in that repository, not here.
 cask "everloud" do
-  version "0.12.0"
-  sha256 "c2b32f81a5c7ec94a14a5d86c45cb3b0a77c4be30f429c4ab7340cee250a5500"
+  version "0.12.1"
+  sha256 "b3a80d3ff9b6d78b7579ad7fbe05e226a72adce68ffd3b123fd72bf01cbbb583"
 
   url "https://download.everloud.ai/everloud/desktop/#{version}/Everloud-#{version}-aarch64.dmg"
   name "Everloud"
